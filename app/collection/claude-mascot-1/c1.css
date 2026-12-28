@@ -10,7 +10,7 @@
     display: block;
     width: var(--frame-width);
     height: var(--frame-height);
-    background-image: url("/sprites/c1.png");
+    background-image: url("/sprites/c1.svg");
     background-repeat: no-repeat;
     background-position: 0 0;
     image-rendering: pixelated;

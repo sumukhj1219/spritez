@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill-rule="evenodd" shape-rendering="crispEdges">
+  <g id="preview">
+    <path fill="#dba248" d="M32 13h5v1h2v1h2v1h1v1h1v1h1v1h1v1h1v1h1v3h1v1h1v3h6v1h1v3h-1v1h-1v1h-1v1h-2v1h-2v1h-5v1h-6v1h-22v-2h-6v-1h-1v-1h-1v-3h1v-1h3v-1h4v-1h2v1h-1v1h-4v1h-3v1h-1v1h1v1h1v1h6v2h20v-1h6v-1h5v-1h2v-1h2v-1h1v-1h1v-1h1v-1h-1v-1h-6v-3h-1v-1h-1v-2h-1v-2h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1h-2v-1h-2v-1h-3v1h-3v1h-3v1h-2v1h-1v1h-1v2h-1v1h-1v2h-1v2h-1v-3h1v-2h1v-2h1v-1h1v-1h1v-1h2v-1h3v-1h3z"/>
+    <path fill="#eab259" d="M33 14h3v1h-2v1h-2v1h-1v1h-1v1h-2v1h-1v1h-1v1h-2v1h-1v3h18v-1h6v1h-4v1h-22v-1h-1v-2h1v-2h1v-1h1v-2h1v-1h1v-1h2v-1h3v-1h3zM46 29h3v1h-2v1h-7v1h-6v1h-12v-1h-4v-1h-1v-1h2v1h4v1h10v-1h6v-1h7zM49 34h1v1h-1z"/>
+    <path fill="#f0b960" d="M34 15h4v1h2v1h1v1h1v1h1v1h1v1h1v2h1v2h-5v1h-11v-5h1v-2h-1v1h-1v6h-2v-3h1v-1h-1v1h-1v3h-3v-3h1v-1h2v-1h1v-1h1v-1h2v-1h1v-1h1v-1h2zM49 29h5v1h1v1h-1v1h-1v1h-1v1h-3v1h-1v1h-5v1h-6v1h-20v-2h-6v-1h-1v-1h-1v-1h1v-1h3v-1h5v1h4v1h12v-1h6v-1h7v-1h2zM49 31v1h-3v1h4v-1h1v-1zM13 33v1h2v1h2v-1h-1v-1zM46 33h-1v1h1zM38 34v1h5v-1zM18 35v1h2v1h17v-1h1v-1h-1v1h-16v-1z"/>
+    <path fill="#e3ab51" d="M30 19h1v2h-1v5h-1v-6h1zM27 22h1v1h-1v3h-1v-3h1zM49 31h2v1h-1v1h-4v1h-1v-1h1v-1h3zM13 33h3v1h1v1h-2v-1h-2zM38 34h5v1h-5v1h-1v1h-17v-1h-2v-1h3v1h16v-1h1z"/>
+    <path fill="#e51111" d="M19 26h2v1h22v-1h5v3h-2v1h-7v1h-6v1h-10v-1h-4v-1h-1v-2h1zM44 27v1h-24v2h4v1h8v-1h6v-1h7v-1h2v-1z"/>
+    <path fill="#ef1313" d="M44 27h3v1h-2v1h-7v1h-4v-1h-1v1h-1v1h-8v-1h7v-1h-7v1h-4v-2h24z"/>
+    <path fill="#e11212" d="M24 29h7v1h-7zM33 29h1v1h-1z"/>
+    <path fill="#c96a4b" d="M11 37h5v2h22v-1h6v-1h4v7h-1v-1h-1v-3h-1v-1h-1v1h-1v6h-1v1h-3v-1h3v-5h-3v5h-1v-5h1v-1h-2v1h-11v5h-1v1h-3v-1h3v-5h-3v5h-1v-5h-3v2h-1v14h4v-1h1v1h18v2h1v5h-2v-6h-14v6h-3v-6h-1v6h-3v-6h-2v-10h-1v-2h-1v-1h-1v-1h-2z"/>
+    <path fill="#d97757" d="M44 39h1v1h1v3h1v1h1v2h4v5h-4v7h-2v6h-3v-6h-1v6h-1v-5h-1v-2h-18v-1h-1v1h-4v-14h1v-2h3v5h1v1h3v-1h1v-5h11v-1h2v1h-1v5h1v1h3v-1h1v-6h1z"/>
+    <path fill="#000000" d="M22 41h3v5h-3zM39 41h3v5h-3z"/>
+  </g>
+</svg>
