@@ -20,8 +20,15 @@ Interactive pixel-art Claude mascots, in three parts: the Next.js gallery (repos
 - `npx tsc --noEmit`: type check
 - `node scripts/sprites-to-svg.mjs cN`: convert a sheet to SVG and verify it against the PNG
 - `node scripts/add-mascot.mjs N <Label>`: add a drawn sheet to the site
+- `node scripts/sync-package.mjs`: copy new site mascots into the npm package
 - `node scripts/check-animations.mjs cN`: check a mascot for repeated animations
 - `node scripts/preview-sprite.mjs cN <folder>`: contact sheet and animated GIF for review
+
+## Publishing the package
+
+Pushing a tag such as `v1.1.0` runs `.github/workflows/publish.yml`, which publishes `package/sprites`
+to npm. The tag must match the version in `package/sprites/package.json`.
+It uses the `NPM_TOKEN` repository secret, which has to be replaced when the token expires.
 
 ## Ask first
 

@@ -86,10 +86,13 @@ Then run `npx tsc --noEmit`, and try all four actions in the browser on the runn
 The site tells visitors to import `ClaudeMascotN` from `claudesprites`, so don't deploy a mascot
 before the package that contains it is published. Ask the user before doing this step.
 
-- **Package:** add `package/sprites/src/claude-mascot-N` (copy mascot 20, which reads its image from
-  `SPRITE_SHEET_URLS`), export it in `src/index.ts`, and update the package README.
-- **Extension:** copy the PNG to `extension/sprites` and add it to `MASCOTS` in `extension/popup.js`.
-- **Root README:** update the number of mascots.
+- **Package:** run `node scripts/sync-package.mjs`, then `npm run build` in `package/sprites`, and
+  raise the package version. New sprite URLs are `REPLACE_ME` placeholders, which block
+  `npm publish` until `npm run upload-sprites` has been run (it needs `CLOUDINARY_URL` in
+  `package/sprites/.env`).
+- **Extension:** only if asked. Copy the PNG to `extension/sprites` and add it to `MASCOTS` in
+  `extension/popup.js`.
+- **READMEs:** update the number of mascots in both. Keep them short.
 
 Uploading to Cloudinary (`npm run upload-sprites`), publishing to npm and committing are the
 user's decision. Never do them without being asked.
